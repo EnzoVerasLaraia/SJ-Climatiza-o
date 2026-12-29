@@ -12,10 +12,11 @@
 <meta property="og:description" content="Instalação, manutenção, higienização e locação para eventos. Peça seu orçamento pelo WhatsApp.">
 <!-- Ao publicar, troque por um endereço completo: https://seudominio.com.br/assets/img/og.jpg -->
 <meta property="og:image" content="assets/img/og.jpg">
-<link rel="icon" type="image/png" href="assets/img/favicon.png">
-<link rel="apple-touch-icon" href="assets/img/favicon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
 <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/logo.webp" as="image">
+<link rel="preload" href="assets/img/logo-negativo.svg" as="image">
 <link rel="preload" href="assets/img/aparelho-0.webp" as="image">
 <link rel="stylesheet" href="css/style.css">
 <script>document.documentElement.classList.add('js')</script>
@@ -32,12 +33,13 @@
 </svg>
 
 <!-- tela de carregamento: some quando a abertura está pronta -->
-<div class="carregando" aria-hidden="true"><img src="assets/img/logo.webp" width="620" height="266" alt=""><i></i></div>
+<div class="carregando" aria-hidden="true"><svg viewBox="0 0 266 242"><path class="traco" pathLength="100" d="M11 221H83A50 50 0 0 0 83 121H71A50 50 0 0 1 71 21H245V171A50 50 0 0 1 195 221H181"/><path class="brasa" pathLength="100" d="M11 221H73"/></svg></div>
 
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 
 <header class="top">
-  <a class="top__logo" href="#inicio" aria-label="SJ Climatização, início"><img src="assets/img/logo.webp" width="620" height="266" alt="SJ Climatização"></a>
+  <span class="top__linha" aria-hidden="true"><i></i></span>
+  <a class="top__logo" href="#inicio" aria-label="SJ Climatização, início"><img src="assets/img/logo-negativo.svg" width="1503" height="282" alt="SJ Climatização"></a>
   <nav class="top__nav" id="menu" aria-label="Principal">
     <a href="#ambiente">Seu ambiente</a>
     <a href="#servicos">Serviços</a>
@@ -45,11 +47,11 @@
     <a href="#historia">História</a>
     <a href="#duvidas">Dúvidas</a>
     <div class="menu__pe">
-      <a class="btn btn--lg" data-wa href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento</a>
+      <a class="btn btn--lg" data-wa href="https://wa.me/5511970421166"><span>Pedir orçamento</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a>
       <a class="menu__ig" href="https://www.instagram.com/sjclimatizacao_/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@sjclimatizacao_</a>
     </div>
   </nav>
-  <a class="btn btn--sm top__cta" data-wa href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento</a>
+  <a class="btn btn--sm top__cta" data-wa href="https://wa.me/5511970421166"><span>Pedir orçamento</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a>
   <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
 </header>
 
@@ -57,21 +59,24 @@
 
   <!-- ================= ABERTURA ================= -->
   <section class="hero" id="inicio">
-    <div class="palco" id="palco1" aria-hidden="true"><div class="ar">
+    <div class="palco" id="palco1"><svg class="cano" aria-hidden="true"></svg><div class="ar">
       <canvas class="ar__brilho" width="500" height="450"></canvas>
       <img class="ar__corpo" src="assets/img/aparelho-0.webp" width="1000" height="435" alt="">
       <canvas class="ar__nevoa" width="605" height="592"></canvas>
+      <span class="visor" aria-hidden="true">22°</span>
+      <button class="ar__liga" type="button" aria-pressed="true" aria-label="Ligar o ar" title="Ligar ou desligar o ar"></button>
     </div></div>
       <div class="hero__copy">
         <h1><span class="linha"><span>Do projeto</span></span> <span class="linha"><span>ao ar gelado.</span></span></h1>
         <div class="hero__lado">
           <p>Instalação, manutenção, higienização e locação de <span class="junto">ar-condicionado</span>. Uma empresa de pai e filho, desde 2014.</p>
-          <a class="btn btn--lg" data-wa href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento</a>
+          <a class="btn btn--lg" data-wa href="https://wa.me/5511970421166"><span>Pedir orçamento</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a>
         </div>
       </div>
   </section>
 
   <section class="manifesto" aria-label="Quem é a SJ">
+    <svg class="cano" aria-hidden="true"></svg>
     <div class="wrap"><p class="falas">A SJ instala, conserta e cuida do ar de casas, comércios e obras. Quando tem evento, leva os aparelhos, monta tudo e volta para buscar.</p></div>
   </section>
 
@@ -79,21 +84,18 @@
   <section class="ambiente" id="ambiente">
     <form class="wrap amb" id="form">
       <h2 data-sobe>Conte como é o seu ambiente</h2>
-      <div class="planta"><svg id="planta" viewBox="0 0 800 700" role="img" aria-label="Planta do ambiente com as medidas escolhidas">
-            <defs>
-              <linearGradient id="sol" x1="1" x2="0"><stop offset="0" stop-color="#7fb2ea" stop-opacity=".5"/><stop offset=".7" stop-color="#7fb2ea" stop-opacity="0"/></linearGradient>
-            </defs>
-            <path id="grade" fill="none" stroke="#a9c0d8" stroke-opacity=".1" stroke-width="1.5"/>
-            <rect class="pl-piso" data-sala x="90" y="80"/>
-            <rect class="pl-sol" data-sala x="90" y="80" fill="url(#sol)"/>
-            <g id="fluxo"></g>
-            <g id="itens"></g>
-            <rect class="pl-parede" data-sala x="90" y="80"/>
-            <g id="raios"></g>
-            <g id="aparelho"><rect x="-58" y="-10" width="116" height="26" rx="6"/><path d="M-44 8H44"/></g>
-            <g class="pl-cota"><path id="cotaL"/><text id="txtL" text-anchor="middle"></text><path id="cotaC"/><text id="txtC" text-anchor="middle"></text></g>
-            <g id="canto"><circle class="alvo" r="64"/><circle class="bola"/><path d="M-9 -9L9 9M9 0V9H0M-9 0V-9H0"/></g>
-          </svg></div>
+      <div class="planta"><svg id="planta" viewBox="0 0 800 700" role="img" aria-label="Maquete do ambiente com as medidas escolhidas">
+          <path class="pl-piso" id="piso"/><path class="pl-grade" id="grade"/>
+          <path class="pl-sol" id="sol"/>
+          <path class="pl-lado" id="paredeC"/><path class="pl-fundo" id="paredeL"/>
+          <path class="pl-janela" id="janela"/><path class="pl-raio" id="raio"/><g id="telas"></g>
+          <g class="cano" id="descida"></g>
+          <g id="aparelho"><path class="ap-topo"/><path class="ap-lado"/><path class="ap-frente"/><path class="ap-boca"/></g>
+          <g id="fluxo"></g><g id="pessoas"></g>
+          <g class="pl-cota"><path id="cotas"/><text id="txtL" text-anchor="middle"></text><text id="txtC" text-anchor="middle"></text></g>
+          <text class="pl-area" id="area" text-anchor="middle"></text>
+          <g id="canto"><circle class="alvo" r="64"/><circle class="bola"/><path d="M-10 0H10M-5 -5L-10 0L-5 5M5 -5L10 0L5 5"/></g>
+        </svg></div>
       <div class="campos">
         <div class="campo"><label for="larg">Largura</label><output id="oL" for="larg"></output><input id="larg" type="range" min="2" max="10" step="0.5" value="4"></div>
         <div class="campo"><label for="comp">Comprimento</label><output id="oC" for="comp"></output><input id="comp" type="range" min="2" max="8" step="0.5" value="4"></div>
@@ -103,7 +105,7 @@
           <label><input type="radio" name="sol" value="0" checked><span>Manhã ou sombra</span></label>
           <label><input type="radio" name="sol" value="1"><span>Sol da tarde</span></label>
         </fieldset>
-        <div class="amb__envio"><button class="btn btn--lg" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</button><p>Essas informações vão prontas na mensagem.</p></div>
+        <div class="amb__envio"><button class="btn btn--lg" type="submit"><span>Enviar pelo WhatsApp</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></button><p>Essas informações vão prontas na mensagem.</p></div>
       </div>
     </form>
   </section>
@@ -115,27 +117,27 @@
       <article class="aleta is-open">
         <img src="assets/img/instalacao.webp" loading="lazy" width="1133" height="1700" alt="Técnico conectando a tubulação de uma condensadora">
         <h3><button type="button" aria-expanded="true" aria-controls="s1">Instalação</button></h3>
-        <div class="aleta__body" id="s1"><p>Da escolha do ponto aos testes finais. A equipe explica cada etapa em linguagem fácil de entender.</p><a class="btn" data-wa="instalação de ar-condicionado" href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir instalação</a></div>
+        <div class="aleta__body" id="s1"><p>Da escolha do ponto aos testes finais. A equipe explica cada etapa em linguagem fácil de entender.</p><a class="btn" data-wa="instalação de ar-condicionado" href="https://wa.me/5511970421166"><span>Pedir instalação</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a></div>
       </article>
       <article class="aleta">
         <img src="assets/img/manutencao.webp" loading="lazy" width="1500" height="1239" alt="Técnico medindo o funcionamento de um equipamento de climatização">
         <h3><button type="button" aria-expanded="false" aria-controls="s2">Manutenção</button></h3>
-        <div class="aleta__body" id="s2"><p>A revisão preventiva encontra falhas antes que virem problemas maiores e gastos inesperados.</p><a class="btn" data-wa="manutenção de ar-condicionado" href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar manutenção</a></div>
+        <div class="aleta__body" id="s2"><p>A revisão preventiva encontra falhas antes que virem problemas maiores e gastos inesperados.</p><a class="btn" data-wa="manutenção de ar-condicionado" href="https://wa.me/5511970421166"><span>Agendar manutenção</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a></div>
       </article>
       <article class="aleta">
         <img src="assets/img/higienizacao.webp" loading="lazy" width="1500" height="1000" alt="Equipe em um andaime lavando condensadoras na parede de um prédio">
         <h3><button type="button" aria-expanded="false" aria-controls="s3">Higienização</button></h3>
-        <div class="aleta__body" id="s3"><p>Limpeza do ar-condicionado de casas e comércios. Conte quantos aparelhos são e onde ficam.</p><a class="btn" data-wa="higienização de ar-condicionado" href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir higienização</a></div>
+        <div class="aleta__body" id="s3"><p>Limpeza do ar-condicionado de casas e comércios. Conte quantos aparelhos são e onde ficam.</p><a class="btn" data-wa="higienização de ar-condicionado" href="https://wa.me/5511970421166"><span>Pedir higienização</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a></div>
       </article>
       <article class="aleta">
         <img src="assets/img/placa.webp" loading="lazy" width="1500" height="1023" alt="Mãos testando uma placa eletrônica na bancada">
         <h3><button type="button" aria-expanded="false" aria-controls="s4">Conserto de placa</button></h3>
-        <div class="aleta__body" id="s4"><p>Liga e desliga sozinho, ignora o controle ou mostra código de erro? Pode ser a placa eletrônica.</p><a class="btn" data-wa="conserto do meu ar-condicionado" href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Descrever o defeito</a></div>
+        <div class="aleta__body" id="s4"><p>Liga e desliga sozinho, ignora o controle ou mostra código de erro? Pode ser a placa eletrônica.</p><a class="btn" data-wa="conserto do meu ar-condicionado" href="https://wa.me/5511970421166"><span>Descrever o defeito</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a></div>
       </article>
       <article class="aleta">
         <img src="assets/img/eventos.webp" loading="lazy" width="1500" height="1000" alt="Tenda branca de evento montada sob céu azul">
         <h3><button type="button" aria-expanded="false" aria-controls="s5">Locação</button></h3>
-        <div class="aleta__body" id="s5"><p>Aparelhos para estandes, camarins e estruturas temporárias, com instalação e desmontagem.</p><a class="btn" data-wa="locação de ar-condicionado para um evento" href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Cotar locação</a></div>
+        <div class="aleta__body" id="s5"><p>Aparelhos para estandes, camarins e estruturas temporárias, com instalação e desmontagem.</p><a class="btn" data-wa="locação de ar-condicionado para um evento" href="https://wa.me/5511970421166"><span>Cotar locação</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a></div>
       </article>
     </div>
     <div class="passos" role="group" aria-label="Escolher serviço"></div>
@@ -147,6 +149,7 @@
       <h2>Cada lugar pede um jeito de trabalhar</h2>
       <div class="lug">
         <div class="lug__tabs" role="tablist" aria-label="Tipo de lugar">
+          <span class="lug__marca" aria-hidden="true"></span>
           <button role="tab" type="button" id="t-casa" aria-controls="p-casa" aria-selected="true">Casa</button>
           <button role="tab" type="button" id="t-loja" aria-controls="p-loja" aria-selected="false" tabindex=-1>Comércio</button>
           <button role="tab" type="button" id="t-obra" aria-controls="p-obra" aria-selected="false" tabindex=-1>Obra</button>
@@ -159,10 +162,10 @@
           <img src="assets/img/salao.webp" loading="lazy" width="1500" height="1001" alt="Salão com mesas postas para um evento">
         </div>
         <div class="lug__txt">
-          <div role="tabpanel" id="p-casa" aria-labelledby="t-casa" tabindex="0"><h3>Conforto sem surpresa no caminho</h3><ol><li>A equipe avalia o ambiente e escolhe o ponto de instalação.</li><li>A tubulação recebe isolamento térmico, que evita perda de rendimento e gotejamento.</li><li>O aparelho é testado e cada etapa é explicada em linguagem simples.</li></ol><a class="btn btn--lg" data-wa="ar-condicionado para minha casa" href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar sobre minha casa</a></div>
-          <div role="tabpanel" id="p-loja" aria-labelledby="t-loja" tabindex="0" hidden><h3>Seu cliente confortável, sua operação de pé</h3><ol><li>O projeto considera o espaço, o movimento e os aparelhos que já existem.</li><li>A instalação segue o planejamento técnico definido para o local.</li><li>A manutenção preventiva encontra falhas antes que o equipamento pare.</li></ol><a class="btn btn--lg" data-wa="ar-condicionado para meu comércio" href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar sobre meu comércio</a></div>
-          <div role="tabpanel" id="p-obra" aria-labelledby="t-obra" tabindex="0" hidden><h3>Três decisões antes de fechar o forro</h3><ol><li>Onde fica cada aparelho e para que lado o ar será direcionado.</li><li>Por onde passam a tubulação e o dreno, que leva a água para fora.</li><li>Onde ficam a alimentação elétrica e o acesso para manutenção.</li></ol><a class="btn btn--lg" data-wa="ajuda com o ar-condicionado de uma obra" href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar sobre minha obra</a></div>
-          <div role="tabpanel" id="p-evento" aria-labelledby="t-evento" tabindex="0" hidden><h3>Climatização montada antes de o público chegar</h3><ol><li>Os aparelhos são carregados, amarrados e levados até o local.</li><li>A equipe instala em estandes, camarins e estruturas temporárias.</li><li>Quando o evento termina, a SJ volta para desmontar e retirar.</li></ol><a class="btn btn--lg" data-wa="locação de ar-condicionado para um evento" href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Falar sobre meu evento</a></div>
+          <div role="tabpanel" id="p-casa" aria-labelledby="t-casa" tabindex="0"><h3>Conforto sem surpresa no caminho</h3><ol><li>A equipe avalia o ambiente e escolhe o ponto de instalação.</li><li>A tubulação recebe isolamento térmico, que evita perda de rendimento e gotejamento.</li><li>O aparelho é testado e cada etapa é explicada em linguagem simples.</li></ol><a class="btn btn--lg" data-wa="ar-condicionado para minha casa" href="https://wa.me/5511970421166"><span>Falar sobre minha casa</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a></div>
+          <div role="tabpanel" id="p-loja" aria-labelledby="t-loja" tabindex="0" hidden><h3>Seu cliente confortável, sua operação de pé</h3><ol><li>O projeto considera o espaço, o movimento e os aparelhos que já existem.</li><li>A instalação segue o planejamento técnico definido para o local.</li><li>A manutenção preventiva encontra falhas antes que o equipamento pare.</li></ol><a class="btn btn--lg" data-wa="ar-condicionado para meu comércio" href="https://wa.me/5511970421166"><span>Falar sobre meu comércio</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a></div>
+          <div role="tabpanel" id="p-obra" aria-labelledby="t-obra" tabindex="0" hidden><h3>Três decisões antes de fechar o forro</h3><ol><li>Onde fica cada aparelho e para que lado o ar será direcionado.</li><li>Por onde passam a tubulação e o dreno, que leva a água para fora.</li><li>Onde ficam a alimentação elétrica e o acesso para manutenção.</li></ol><a class="btn btn--lg" data-wa="ajuda com o ar-condicionado de uma obra" href="https://wa.me/5511970421166"><span>Falar sobre minha obra</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a></div>
+          <div role="tabpanel" id="p-evento" aria-labelledby="t-evento" tabindex="0" hidden><h3>Climatização montada antes de o público chegar</h3><ol><li>Os aparelhos são carregados, amarrados e levados até o local.</li><li>A equipe instala em estandes, camarins e estruturas temporárias.</li><li>Quando o evento termina, a SJ volta para desmontar e retirar.</li></ol><a class="btn btn--lg" data-wa="locação de ar-condicionado para um evento" href="https://wa.me/5511970421166"><span>Falar sobre meu evento</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a></div>
         </div>
       </div>
     </div>
@@ -173,7 +176,7 @@
     <div class="wrap">
       <p class="sr">Em 2014 a empresa se chamava San Juan Locações. Hoje é SJ Climatização.</p>
       <div class="nome" aria-hidden="true">
-        <div class="nome__palavra"><b>S</b><span class="miolo">an</span><span class="vao"></span><b>J</b><span class="miolo">uan</span></div>
+        <div class="nome__palavra"><svg class="letra" viewBox="0 0 154 242"><path d="M11 221H83A50 50 0 0 0 83 121H71A50 50 0 0 1 71 21H159"/><path class="brasa" d="M11 221H73"/></svg><span class="miolo">an</span><span class="vao"></span><svg class="letra letra--j" viewBox="154 0 112 242"><path d="M154 21H245V171A50 50 0 0 1 195 221H181"/></svg><span class="miolo">uan</span></div>
         <div class="nome__leg"><span class="leg-a">Locações, 2014</span><span class="leg-b">Climatização, hoje</span></div>
       </div>
       <h2 data-sobe>Na SJ, até o nome passou de pai para filho</h2>
@@ -202,29 +205,31 @@
         <details name="faq"><summary>Na locação, quem instala e retira os aparelhos?</summary><p>A própria SJ. A equipe cuida do transporte, da instalação e da desmontagem.</p></details>
         <details name="faq"><summary>Estou em obra. Em que momento devo chamar?</summary><p>Antes de fechar o forro. A posição dos aparelhos, a tubulação, o dreno e a elétrica precisam estar definidos antes do acabamento.</p></details>
       </div>
-      <div class="faq__fim"><p>Ficou outra dúvida?</p><a class="btn" data-wa-texto="Olá! Vim pelo site da SJ Climatização e tenho uma dúvida." href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Perguntar no WhatsApp</a></div>
+      <div class="faq__fim"><p>Ficou outra dúvida?</p><a class="btn" data-wa-texto="Olá! Vim pelo site da SJ Climatização e tenho uma dúvida." href="https://wa.me/5511970421166"><span>Perguntar no WhatsApp</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a></div>
     </div>
   </section>
 
   <!-- ================= FINAL ================= -->
   <section class="final" id="final">
+    <svg class="cano" aria-hidden="true"></svg>
     <div class="palco" id="palco2" aria-hidden="true"><div class="ar">
       <canvas class="ar__brilho" width="500" height="450"></canvas>
       <img class="ar__corpo" src="assets/img/aparelho-0.webp" width="1000" height="435" alt="" loading="lazy">
       <canvas class="ar__nevoa" width="605" height="592"></canvas>
+      <span class="visor">22°</span>
     </div></div>
       <div class="final__copy">
         <h2><span class="lin lin--a">Vamos climatizar</span> <span class="lin lin--b">o seu espaço?</span></h2>
         <div class="final__pe">
           <p>Mande o tipo de ambiente e a sua região. A SJ responde com um orçamento para o seu caso.</p>
-          <a class="btn btn--lg btn--xl" data-wa href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+          <a class="btn btn--lg btn--xl" data-wa href="https://wa.me/5511970421166"><span>Chamar no WhatsApp</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a>
         </div>
       </div>
   </section>
 </main>
 
 <footer class="pe">
-  <img src="assets/img/logo.webp" loading="lazy" width="620" height="266" alt="SJ Climatização">
+  <img src="assets/img/logo-cor.svg" loading="lazy" width="1503" height="282" alt="SJ Climatização">
   <p>Instalação, manutenção e higienização.<br>Locação para eventos.</p>
   <ul>
     <li><a data-wa href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>(11) 97042-1166</a></li>
@@ -232,7 +237,7 @@
   </ul>
 </footer>
 
-<div class="barra"><a class="btn btn--lg" data-wa href="https://wa.me/5511970421166"><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir orçamento</a></div>
+<div class="barra"><a class="btn btn--lg" data-wa href="https://wa.me/5511970421166"><span>Pedir orçamento</span><i class="btn__wa"><svg aria-hidden="true"><use href="#i-wa"/></svg></i></a></div>
 
 <script src="assets/vendor/gsap.min.js" defer></script>
 <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
